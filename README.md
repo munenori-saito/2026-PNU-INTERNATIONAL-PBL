@@ -1,4 +1,4 @@
 # 2026-PNU-INTERNATIONAL-PBL
 
-Computer vision notebooks, Hailo deployment code, trained model artifacts, and
-training results for the 2026 PNU International PBL project.
+YOLO object detection for Raspberry Pi with an AI HAT. This repository contains
+training notebooks, Hailo deployment code, trained models, and training results.
