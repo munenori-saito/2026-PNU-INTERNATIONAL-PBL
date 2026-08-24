@@ -1,0 +1,27 @@
+description: Ultralytics YOLO11s model trained on /content/pbl2026v2-7/data.yaml
+author: Ultralytics
+date: '2026-08-20T08:36:00.642050+00:00'
+version: 8.4.123
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: Heavy cylinder
+  1: Heavy sphere
+  2: Heavy square-form
+  3: Heavy triangle
+  4: Light cylinder
+  5: Light sphere
+  6: Light square-form
+  7: Light triangle
+args:
+  batch: 1
+  quantize: 16
+channels: 3
+end2end: false

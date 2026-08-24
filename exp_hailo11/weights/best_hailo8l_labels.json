@@ -1,0 +1,15 @@
+{
+  "detection_threshold": 0.5,
+  "max_boxes": 200,
+  "labels": [
+    "unlabeled",
+    "Heavy cylinder",
+    "Heavy sphere",
+    "Heavy square-form",
+    "Heavy triangle",
+    "Light cylinder",
+    "Light sphere",
+    "Light square-form",
+    "Light triangle"
+  ]
+}
